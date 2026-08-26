@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MAAZA Payment Page</title>
+  <link rel ="stylesheet" href="PAY2.CSS">
+<script src="PAY.JS" defer></script>
+  
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="payment-box">
+
+      <h1>Payment Checkout</h1>
+      <p class="subtitle">
+        Complete your refreshing MAAZA order
+      </p>
+
+      <!-- CUSTOMER DETAILS -->
+      <div class="section-title">Customer Details</div>
+
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+      </div>
+
+      <div class="input-group">
+        <label>Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter phone number" pattern="[0-9]{10}" maxlength="10" required>
+      </div>
+
+      <div class="input-group">
+        <label>Delivery Address</label>
+        <textarea id="address" rows="4" placeholder="Enter delivery address"></textarea>
+      </div>
+
+      <!-- QUANTITY -->
+      <div class="section-title">Order Quantity</div>
+
+      <div class="input-group">
+        <label>Select Quantity</label>
+        <select id="quantity">
+          <option value="1">1 Drink</option>
+          <option value="2">2 Drinks</option>
+          <option value="3">3 Drinks</option>
+          <option value="4">4 Drinks</option>
+          <option value="5">5 Drinks</option>
+        </select>
+      </div>
+
+      <!-- PAYMENT -->
+      <div class="section-title">Payment Options</div>
+
+      <div class="payment-options">
+
+        <!-- UPI -->
+        <label class="option">
+          <input type="radio" name="payment" value="upi">
+          UPI Payment
+        </label>
+
+        <div class="upi-box" id="upiBox">
+          <div class="input-group">
+            <input type="text" id="upiId" placeholder="Enter UPI ID">
+          </div>
+        </div>
+
+        <!-- GOOGLE PAY -->
+        <label class="option">
+          <input type="radio" name="payment" value="gpay">
+          Google Pay
+        </label>
+
+        <div class="gpay-box" id="gpayBox">
+          <h3>Google Pay Selected</h3>
+          <p>Secure payment processing enabled</p>
+        </div>
+
+        <!-- COD -->
+        <label class="option">
+          <input type="radio" name="payment" value="cod">
+          Cash on Delivery
+        </label>
+
+        <div class="cod-box" id="codBox">
+          <p style="color:#666;">
+            Pay with cash when your order arrives.
+          </p>
+        </div>
+
+      </div>
+
+      <button class="pay-btn" onclick="makePayment()">
+        Proceed Payment
+      </button>
+
+      <div class="success" id="successMsg">
+        ✅ Payment Successful! <br><br>
+        Your order has been confirmed.
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="summary-box">
+
+      <h2>Order Summary</h2>
+
+      <div class="price-row">
+        <span>Price Per Drink</span>
+        <span>₹80</span>
+      </div>
+
+      <div class="price-row">
+        <span>Quantity</span>
+        <span id="qtyText">1</span>
+      </div>
+
+      <div class="price-row">
+        <span>Delivery Charges</span>
+        <span>₹20</span>
+      </div>
+
+      <div class="price-row total">
+        <span>Total</span>
+        <span id="totalPrice">₹100</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  
+
+</body>
+</html>

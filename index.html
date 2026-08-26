@@ -1,0 +1,282 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAZZA Soft Drinks</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+<script src="index.js" defer> </script>
+ 
+    /* header{background-color: red;} */
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+
+  <header>
+    <div class="logo">MAZZA</div>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#drinks">Drinks</a></li>
+        <li><a href="#flavours">Flavours</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#review">Review</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero" id="home">
+    <video autoplay muted loop playsinline>
+      <source src="liquid.mp4" type="video/mp4">
+    </video>
+
+    <div class="liquid-animation"></div>
+
+    <div class="hero-text">
+      <h1>Feel The Real Mango Energy</h1>
+
+      <p>
+        Refresh your mood with MAZZA soft drinks. Enjoy the perfect taste,
+        premium freshness, fruity flavours and energetic vibes in every sip.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#review" class="btn btn-primary">Review</a>
+        <a href="#feedback" class="btn btn-secondary">Give Feedback</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <a href="https://www.enjoymaaza.com/" target="_blank">
+      <img src="image.jpeg" alt="description of image" ></a>
+    </div>
+  </section>
+
+  <!-- DRINKS SECTION -->
+
+  <section class="drinks" id="drinks">
+
+    <div class="section-title">
+      <h2>Popular Drinks</h2>
+      <p>Choose your favourite refreshing MAZZA drink</p>
+    </div>
+
+    <div class="drinks-wrapper">
+      <button class="arrow" onclick="previousDrink()">❮</button>
+
+      <div class="drink-container" id="drinkContainer">
+
+        <div class="drink-card">
+          <img src="mango1.png" alt="Mango Drink">
+          <div class="drink-content">
+            <h3>Mango Blast</h3>
+            <p>Rich mango flavour with chilled freshness and premium fruit taste.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="drink-card">
+          <img src="banana1.png" alt="Banana Drink">
+          <div class="drink-content">
+            <h3>Banana Blend</h3>
+            <p>Creamy banana flavour with smooth and energetic fruity sensation.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="drink-card">
+          <img src="guava1.png" alt="Guava Drink">
+          <div class="drink-content">
+            <h3>Guava Fresh</h3>
+            <p>Tangy guava flavour with cool sparkling energy and smooth texture.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="drink-card">
+          <img src="orange.png" alt="Orange Drink">
+          <div class="drink-content">
+            <h3>Orange Zest</h3>
+            <p>Citrusy orange flavour with vibrant taste and natural freshness.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="drink-card">
+          <img src="pine.png" alt="Pineapple Drink">
+          <div class="drink-content">
+            <h3>Pineapple Rush</h3>
+            <p>Tropical pineapple taste with exotic flavour and refreshing punch.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="drink-card">
+          <img src="pome.png" alt="pomegrant Drink">
+          <div class="drink-content">
+            <h3>pomegrant Blend</h3>
+            <p>Sweet pomegrant essence with smooth fruity blend and natural taste.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="drink-card">
+          <img src="watermelon.png" alt="Watermelon Drink">
+          <div class="drink-content">
+            <h3>Watermelon Wave</h3>
+            <p>Refreshing watermelon flavour with cool summer vibes and hydration.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="drink-card">
+          <img src="lychee.png" alt="lychee Drink">
+          <div class="drink-content">
+            <h3>lychee sweetness</h3>
+            <p>Juicy lychee flavour with sweet taste and premium juice blend.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+        <div class="drink-card">
+          <img src="tropical.png" alt="Passion Fruit Drink">
+          <div class="drink-content">
+            <h3>Passion Twist</h3>
+            <p>Exotic passion fruit with tangy sweetness and tropical sensation.</p>
+            <a href="PAY.HTML" class="card-btn">Buy Now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="arrow" onclick="nextDrink()">❯</button>
+    </div>
+
+  </section>
+
+  <!-- FLAVOURS SECTION -->
+
+  <section class="flavours" id="flavours">
+
+    <div class="section-title">
+      <h2>MAZZA Flavours</h2>
+      <p>Discover exciting and refreshing flavours</p>
+    </div>
+
+    <div class="flavour-boxes">
+
+      <div class="flavour">
+        <h3>Mango Magic</h3>
+        <p>
+          Natural mango taste with rich fruity freshness and sweet aroma.
+        </p>
+      </div>
+
+      <div class="flavour">
+        <h3>Mint Lime</h3>
+        <p>
+          Cool mint and lemon combination for ultimate summer freshness.
+        </p>
+      </div>
+
+      <div class="flavour">
+        <h3>Peach Punch</h3>
+        <p>
+          Smooth peach flavour with refreshing chilled drink experience.
+        </p>
+      </div>
+
+      <div class="flavour">
+        <h3>Strawberry Pop</h3>
+        <p>
+          Sweet strawberry taste packed with sparkling fruity energy.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FEEDBACK SECTION -->
+
+  <section class="feedback" id="feedback">
+
+    <div class="section-title">
+      <h2 style="color:#ffcc00;">Customer Feedback</h2>
+      <p style="color:#ddd;">
+        Share your experience with MAZZA soft drinks
+      </p>
+    </div>
+
+    <div class="feedback-container">
+
+      <form>
+        
+
+        <input id="feedbackName" type="text" placeholder="Enter Your Name" required>
+
+        <input id="feedbackEmail" type="email" placeholder="Enter Your Email" required>
+        <textarea id="feedbackMessage" placeholder="Write Your Feedback"></textarea>
+
+        <div class="rating-group">
+          <span class="rating-label">Your Rating</span>
+          <div class="star-rating" id="starRating" aria-label="Select star rating">
+            <span class="star" data-value="1">☆</span>
+            <span class="star" data-value="2">☆</span>
+            <span class="star" data-value="3">☆</span>
+            <span class="star" data-value="4">☆</span>
+            <span class="star" data-value="5">☆</span>
+          </div>
+          <input type="hidden" id="ratingInput" name="rating" value="0">
+        </div>
+
+        
+
+        <button type="submit" class="submit-btn">
+          Submit Feedback
+        </button>
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- REVIEW SECTION -->
+
+  <section class="review" id="review">
+    <div class="section-title">
+      <h2>Customer Reviews</h2>
+      <p>Submitted feedback appears here below.</p>
+    </div>
+
+    <div class="review-container">
+      <div class="review-list" id="reviewList">
+        <div class="review-empty" id="reviewEmpty">
+          No reviews yet. Submit your feedback and see it appear here.
+        </div>
+      </div>
+      <!-- <div class="feedre" style="background-color: red;"> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 MAZZA Soft Drinks | Designed With Modern UI & Animations
+  </footer>
+
+  
+
+</body>
+</html>
